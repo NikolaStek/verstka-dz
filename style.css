@@ -1,0 +1,116 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: serif;
+}
+
+.hero{
+height:100vh;
+background:url("https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8YmFsaXxlbnwwfHwwfHx8MA%3D%3D") center/cover no-repeat;
+color:white;
+padding:40px;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.navbar ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.hero-text{
+margin-top:150px;
+max-width:500px;
+}
+
+.hero-text h1{
+font-size:70px;
+}
+
+.hero-text button{
+margin-top:20px;
+padding:12px 30px;
+border:1px solid white;
+border-radius: 20px;
+background:transparent;
+color:white;
+cursor:pointer;
+}
+
+.licence{
+background:#e5e5e5;
+text-align:center;
+padding:80px 10%;
+}
+
+.cards{
+display:flex;
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:white;
+padding:20px;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card button{
+margin-top:10px;
+padding:10px 20px;
+border:1px solid black;
+background:transparent;
+cursor:pointer;
+border-radius: 20px;
+}
+
+.place{
+display:flex;
+}
+
+.place-img img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.place-text{
+padding:80px;
+background:#f4f4f4;
+}
+
+.place-text button{
+margin-top:20px;
+padding:10px 25px;
+border:1px solid black;
+background:transparent;
+border-radius: 20px;
+}
+
+.love{
+display:flex;
+}
+
+.love-text{
+background:#3d4a38;
+color:white;
+padding:80px;
+width:50%;
+}
+
+.love-img img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
